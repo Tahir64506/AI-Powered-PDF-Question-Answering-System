@@ -1,0 +1,55 @@
+{
+  "sample_pdf": "sample_docs/ai_handbook.pdf",
+  "num_pages": 2,
+  "num_characters_extracted": 1783,
+  "num_chunks": 7,
+  "chunk_size": 350,
+  "chunk_overlap": 60,
+  "queries_tested": [
+    {
+      "query": "What are the five core stages of a standard RAG pipeline?",
+      "top_chunks": [
+        {
+          "chunk_id": 1,
+          "score": 0.362,
+          "text": "l knowledge base\u2014such as uploaded PDFs\u2014\nand feeds them into the prompt so the LLM can generate grounded, accurate answers.\nThe standard RAG pipeline consists of five core stages:\n1. Document Ingestion: Extracting raw tex..."
+        },
+        {
+          "chunk_id": 0,
+          "score": 0.1553,
+          "text": "[Page 1]\nChapter 1: Introduction to Retrieval-Augmented Generation (RAG)\nRetrieval-Augmented Generation (RAG) combines information retrieval with large language\nmodels (LLMs). Instead of relying solely on static pre-trai..."
+        }
+      ]
+    },
+    {
+      "query": "Why is FAISS ideal for Streamlit prototypes?",
+      "top_chunks": [
+        {
+          "chunk_id": 4,
+          "score": 0.2953,
+          "text": "r\nefficient similarity search and clustering of dense vectors. It runs entirely in\nmemory and can be saved locally to disk, making it ideal for prototypes and single-user\nStreamlit applications. Chroma is an open-source ..."
+        },
+        {
+          "chunk_id": 2,
+          "score": 0.0685,
+          "text": "ext into overlapping chunks (e.g., 500 characters\n   with a 50-character overlap) to preserve semantic context across boundaries.\n3. Embedding Generation: Converting each chunk into a dense numerical vector.\n4. Vector St..."
+        }
+      ]
+    },
+    {
+      "query": "What metrics are used to evaluate a PDF Q&A application?",
+      "top_chunks": [
+        {
+          "chunk_id": 4,
+          "score": 0.2065,
+          "text": "r\nefficient similarity search and clustering of dense vectors. It runs entirely in\nmemory and can be saved locally to disk, making it ideal for prototypes and single-user\nStreamlit applications. Chroma is an open-source ..."
+        },
+        {
+          "chunk_id": 5,
+          "score": 0.2013,
+          "text": "hen evaluating a PDF Q&A application, teams track retrieval relevance (hit rate,\nrecall@k), answer faithfulness (whether claims are supported by retrieved chunks),\nand latency. Common pitfalls include overly small chunks..."
+        }
+      ]
+    }
+  ]
+}
